@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>EduSpace - Réserver</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root { --deep-blue: #0a0e27; --deep-purple: #240046; --accent: #9d4edd; }
+        body { background: radial-gradient(circle at top right, var(--deep-purple), var(--deep-blue)); color: white; min-height: 100vh; display: flex; align-items: center; }
+        .card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 25px; }
+        .form-control { background: rgba(0, 0, 0, 0.2); border: 1px solid rgba(255, 255, 255, 0.1); color: white !important; }
+        .form-control[readonly] { background: rgba(157, 78, 221, 0.05); color: var(--accent) !important; }
+        .btn-primary { background: var(--accent); border: none; border-radius: 12px; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow-lg p-4">
+                <a href="/details-salle/{{ salle.id }}" class="btn btn-link text-white-50 text-decoration-none mb-3 p-0">← Retour au planning</a>
+
+                <h2 class="fw-bold mb-4">Confirmation</h2>
+                <form action="" method="post">
+                    <div class="mb-3">
+                        <label class="small text-uppercase opacity-50 mb-1">Espace</label>
+                        <input type="text" class="form-control" value="Salle {{ salle.numero }}" readonly>
+                    </div>
+                    <div class="mb-3">
+                        <label class="small text-uppercase opacity-50 mb-1">Date</label>
+                        <input type="date" name="date" class="form-control" value="{{ date_val }}" required>
+                    </div>
+                    <div class="row">
+                        <div class="col-6 mb-3">
+                            <label class="small text-uppercase opacity-50 mb-1">Début</label>
+                            <input type="time" name="heure_debut" class="form-control" value="{{ h_debut }}" required>
+                        </div>
+                        <div class="col-6 mb-3">
+                            <label class="small text-uppercase opacity-50 mb-1">Fin</label>
+                            <input type="time" name="heure_fin" class="form-control" value="{{ h_fin }}" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 p-3 mt-3">VALIDER</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

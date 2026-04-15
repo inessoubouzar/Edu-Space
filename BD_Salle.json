@@ -1,0 +1,650 @@
+{
+  "salles": [
+    {
+      "id": "1-01",
+      "batiment": 1,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "1-02",
+      "batiment": 1,
+      "numero_salle": 2,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "1-03",
+      "batiment": 1,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "1-04",
+      "batiment": 1,
+      "numero_salle": 4,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "1-05",
+      "batiment": 1,
+      "numero_salle": 5,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "1-06",
+      "batiment": 1,
+      "numero_salle": 6,
+      "type": "standard",
+      "capacite": 30
+    }, 
+    {
+      "id": "1-07",
+      "batiment": 1,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 30
+    }, 
+    {
+      "id": "1-08",
+      "batiment": 1,
+      "numero_salle": 8,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "1-09",
+      "batiment": 1,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "1-10",
+      "batiment": 1,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 42
+    },
+    {
+      "id": "2-01",
+      "batiment": 2,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "2-02",
+      "batiment": 2,
+      "numero_salle": 2,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "2-03",
+      "batiment": 2,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 30
+    },
+    {   
+      "id": "2-04",
+      "batiment": 2,
+      "numero_salle": 4,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "2-05",
+      "batiment": 2,
+      "numero_salle": 5,
+      "type": "standard",
+      "capacite": 32
+    },
+    {
+      "id": "2-06",
+      "batiment": 2,
+      "numero_salle": 6,
+      "type": "standard",
+      "capacite": 30
+    } ,  
+    {
+      "id": "2-07",
+      "batiment": 2,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 30
+    } ,
+    {
+      "id": "2-08",
+      "batiment": 2,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "2-09",
+      "batiment": 2,
+      "numero_salle": 9,
+      "type": "informatique",
+      "capacite": 33
+    },
+    {
+      "id": "2-10",
+      "batiment": 2,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "3-01",
+      "batiment": 3,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "3-02",
+      "batiment": 3,
+      "numero_salle": 2,
+      "type": "standard",
+      "capacite": 31
+    },
+    {
+      "id": "3-03",
+      "batiment": 3,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "3-04",
+      "batiment": 3,
+      "numero_salle": 4,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "3-05",
+      "batiment": 3,
+      "numero_salle": 5,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "3-06",
+      "batiment": 3,
+      "numero_salle": 6,
+      "type": "standard",
+      "capacite": 23
+    } ,  
+    {
+      "id": "3-07",
+      "batiment": 3,
+      "numero_salle": 7,
+      "type": "informatique",
+      "capacite": 30
+    } ,
+    {
+      "id": "3-08",
+      "batiment": 3,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "3-09",
+      "batiment": 3,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "3-10",
+      "batiment": 3,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "4-01",
+      "batiment": 4,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 30
+    } ,
+    {
+      "id": "4-02",
+      "batiment": 4,
+      "numero_salle": 2,
+      "type": "informatique",
+      "capacite": 14
+    },
+    {
+      "id": "4-05",
+      "batiment": 4,
+      "numero_salle": 5,
+      "type": "standard",
+      "capacite": 31
+    },
+    {
+      "id": "4-06",
+      "batiment": 4,
+      "numero_salle": 6,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "4-07",
+      "batiment": 4,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 12
+    },
+    {
+      "id": "4-08",
+      "batiment": 4,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "4-09",
+      "batiment": 4,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 12
+    },
+    {
+      "id": "4-10",
+      "batiment": 4,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "5-01",
+      "batiment": 5,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 32
+    },
+    {
+      "id": "5-02",
+      "batiment": 5,
+      "numero_salle": 2,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "5-03",
+      "batiment": 5,
+      "numero_salle": 3,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "5-04",
+      "batiment": 5,
+      "numero_salle": 4,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "5-05",
+      "batiment": 5,
+      "numero_salle": 5,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "5-06",
+      "batiment": 5,
+      "numero_salle": 6,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "5-07",
+      "batiment": 5,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "5-08",
+      "batiment": 5,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "5-09",
+      "batiment": 5,
+      "numero_salle": 9,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "5-10",
+      "batiment": 5,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 12
+    },
+    {
+      "id": "6-07",
+      "batiment": 6,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "6-08",
+      "batiment": 6,
+      "numero_salle": 8,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "6-09",
+      "batiment": 6,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "6-10",
+      "batiment": 6,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-01",
+      "batiment": 7,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-02",
+      "batiment": 7,
+      "numero_salle": 2,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-03",
+      "batiment": 7,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-04",
+      "batiment": 7,
+      "numero_salle": 4,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-05",
+      "batiment": 7,
+      "numero_salle": 5,
+      "type": "informatique",
+      "capacite": 12
+    },
+    {
+      "id": "7-06",
+      "batiment": 7,
+      "numero_salle": 6,
+      "type": "standard",
+      "capacite": 21
+    },
+    {
+      "id": "7-07",
+      "batiment": 7,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-08",
+      "batiment": 7,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "7-09",
+      "batiment": 7,
+      "numero_salle": 9,
+      "type": "informatique",
+      "capacite": 34
+    },
+    {
+      "id": "7-10",
+      "batiment": 7,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "8-01",
+      "batiment": 8,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "8-02",
+      "batiment": 8,
+      "numero_salle": 2,
+      "type": "standard",
+      "capacite": 33
+    },
+    {
+      "id": "8-03",
+      "batiment": 8,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "8-04",
+      "batiment": 8,
+      "numero_salle": 4,
+      "type": "standard",
+      "capacite": 42
+    },
+    {
+      "id": "8-05",
+      "batiment": 8,
+      "numero_salle": 5,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "8-06",
+      "batiment": 8,
+      "numero_salle": 6,
+      "type": "informatique",
+      "capacite": 12
+    },
+    {
+      "id": "8-07",
+      "batiment": 8,
+      "numero_salle": 7,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "8-08",
+      "batiment": 8,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 33
+    },
+    {
+      "id": "8-09",
+      "batiment": 8,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "8-10",
+      "batiment": 8,
+      "numero_salle": 10,
+      "type": "standard",
+      "capacite": 32
+    },
+    {
+      "id": "9-01",
+      "batiment": 9,
+      "numero_salle": 1,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "9-02",
+      "batiment": 9,
+      "numero_salle": 2,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "9-03",
+      "batiment": 9,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "9-04",
+      "batiment": 9,
+      "numero_salle": 4,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "9-05",
+      "batiment": 9,
+      "numero_salle": 5,
+      "type": "informatique",
+      "capacite": 31
+    },
+    {
+      "id": "9-06",
+      "batiment": 9,
+      "numero_salle": 6,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "9-07",
+      "batiment": 9,
+      "numero_salle": 7,
+      "type": "informatique",
+      "capacite": 21
+    },
+    {
+      "id": "9-08",
+      "batiment": 9,
+      "numero_salle": 8,
+      "type": "standard",
+      "capacite": 21
+    },
+    {
+      "id": "9-09",
+      "batiment": 9,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 40
+    },
+    {
+      "id": "9-10",
+      "batiment": 9,
+      "numero_salle": 10,
+      "type": "informatique",
+      "capacite": 30
+    },
+    {
+      "id": "10-01",
+      "batiment": 10,
+      "numero_salle": 1,
+      "type": "standard",
+      "capacite": 32
+    },
+    {
+      "id": "10-02",
+      "batiment": 10,
+      "numero_salle": 2,
+      "type": "informatique",
+      "capacite": 22
+    },
+    {
+      "id": "10-03",
+      "batiment": 10,
+      "numero_salle": 3,
+      "type": "standard",
+      "capacite": 23
+    },
+    {
+      "id": "10-04",
+      "batiment": 10,
+      "numero_salle": 4,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "10-05",
+      "batiment": 10,
+      "numero_salle": 5,
+      "type": "informatique",
+      "capacite": 22
+    },
+    {
+      "id": "10-06",
+      "batiment": 10,
+      "numero_salle": 6,
+      "type": "standard",
+      "capacite": 45
+    },
+    {
+      "id": "10-07",
+      "batiment": 10,
+      "numero_salle": 7,
+      "type": "informatique",
+      "capacite": 24
+    },
+    {
+      "id": "10-08",
+      "batiment": 10,
+      "numero_salle": 8,
+      "type": "informatique",
+      "capacite": 12
+    },
+    {
+      "id": "10-09",
+      "batiment": 10,
+      "numero_salle": 9,
+      "type": "standard",
+      "capacite": 30
+    },
+    {
+      "id": "10-10",
+      "batiment": 10,
+      "numero_salle": 10,
+      "type": "informatique",
+      "capacite": 24
+    }  
+
+
+  ]
+}
